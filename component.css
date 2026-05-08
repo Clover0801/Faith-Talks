@@ -1,0 +1,350 @@
+.animate-on-scroll {
+    opacity: 0;          
+    transition: all 0.6s ease-out;
+}
+
+.animate-on-scroll.slide-left.visible {
+    opacity: 1;
+    transform: translateX(0);
+    transition: all 0.6s ease-out;
+}
+
+.animate-on-scroll.slide-left {
+    transform: translateX(-50px);
+}
+
+.animate-on-scroll.slide-right.visible {
+    opacity: 1;
+    transform: translateX(0);
+    transition: all 0.6s ease-out;
+}
+
+.animate-on-scroll.slide-right {
+    transform: translateX(50px); 
+}
+
+.animate-on-scroll.fadein.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.animate-on-scroll.fadein {
+    transform: translateY(20px);
+}
+
+.more-text {
+    max-height: 0;
+    overflow: hidden;
+    display: block;
+    transition: max-height 0.4s ease;
+}
+
+.topic-card.expanded .more-text {
+    max-height: 200px; 
+}
+
+@media (max-width: 1024px) {
+    body {
+        padding-top: 0;
+    }
+
+    nav {
+        margin: 15px;
+        right: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        margin: 10px 0 0 0;
+        gap: 14px;
+        margin-right: 0;
+    }
+
+    #brand {
+        margin: 0 10px 0 0;
+        font-size: 1.3rem;
+    }
+
+    .home-content {
+        margin: 100px 30px 30px 30px;
+    }
+
+    .feature-topic {
+        margin: 0 30px;
+    }
+
+    .feature-topic-content {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .feature-topic-content img {
+        width: 100%;
+        height: auto;
+        max-width: 380px;
+        margin: 20px 0 0 0;
+    }
+
+    .topic-cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        margin: 0 auto;
+    }
+
+    .topic-card {
+        width: min(100%, 520px);
+    }
+
+    .team-title {
+        margin: 80px 0 20px 5%;
+    }
+
+    .member-cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .member-card {
+        padding: 30px 40px;
+        width: min(100%, 440px);
+    }
+
+    .about {
+        flex-direction: column;
+    }
+
+    .about-host,
+    .about-content {
+        margin: 80px 5% 20px 5%;
+    }
+
+    .about-text h3 {
+        font-size: 2.2rem;
+    }
+
+    .contact {
+        flex-direction: column;
+    }
+
+    .contact-title {
+        margin: 80px 0 20px 5%;
+    }
+
+    .contact-content {
+        margin: 60px 5% 50px 5%;
+        padding: 20px;
+        width: min(100%, 460px);
+    }
+
+    .contact-form {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .contact-form .btn {
+        width: 50%;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding-top: 0;
+    }
+
+    nav {
+        margin: 10px;
+        right: 10px;
+        padding: 8px 12px;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 8px;
+        margin: 8px auto 0 auto;
+        width: 100%;
+    }
+
+    nav ul li a {
+        font-size: 0.9rem;
+        margin: 0 4px;
+    }
+
+    #brand {
+        font-size: 1rem;
+        margin: 0 8px 0 0;
+    }
+
+    .home-title h1 {
+        font-size: 1.8rem;
+        margin-bottom: 15px;
+        margin-top: 40px;
+    }
+
+    .home-content {
+        margin: 40px 15px;
+        padding-top: 20px;
+    }
+
+    .home-content p,
+    .feature-topic-content .content p,
+    .topic-card p,
+    .member-card p,
+    .about-text p,
+    .contact-title p {
+        font-size: 0.9rem;
+        line-height: 1.4;
+    }
+
+    .feature-topic {
+        margin: 30px 15px;
+    }
+
+    .feature-topic-content {
+        padding: 12px;
+        gap: 12px;
+    }
+
+    .feature-topic-content .content {
+        margin-right: 0;
+    }
+
+    .content h3 {
+        font-size: 1.2rem;
+        margin-left: 0;
+        margin-bottom: 8px;
+    }
+
+    .content p {
+        margin-left: 0;
+    }
+
+    .feature-topic-content img {
+        max-width: 100%;
+        height: auto;
+        margin: 0;
+    }
+
+    .topic-title h2 {
+        font-size: 1.8rem;
+        margin: 40px 0px 0px 0;
+    }
+
+    .topic-card {
+        width: 100%;
+        padding: 12px 15px 15px 15px;
+    }
+
+    .topic-card h3 {
+        font-size: 1.2rem;
+        margin-top: 5px;
+    }
+
+    .topic-card .read-more-btn {
+        margin: 8px 10px;
+        padding: 8px 20px;
+        font-size: 0.9rem;
+    }
+
+    .team-title {
+        margin: 40px 0 20px 5%;
+    }
+
+    .team-title h2 {
+        font-size: 1.8rem;
+        margin: 10px 0;
+    }
+
+    .member-card {
+        width: 90%;
+        padding: 20px 15px;
+        margin: 0 auto;
+    }
+
+    .member-card img {
+        height: 18vh;
+    }
+
+    .member-card h3 {
+        font-size: 1.2rem;
+        margin: 12px 0 6px 0;
+    }
+
+    .about-host,
+    .about-content {
+        margin: 40px 5% 20px 5%;
+    }
+
+    .host-card {
+        width: 100%;
+        height: auto;
+        padding: 20px 15px;
+        margin: 30px auto;
+        max-width: 280px;
+    }
+
+    .host-card img {
+        width: 80%;
+        height: auto;
+    }
+
+    .host-card h3 {
+        font-size: 1.1rem;
+        margin: 12px 0 6px 0;
+    }
+
+    .host-card p {
+        font-size: 0.9rem;
+    }
+
+    .about-text h3 {
+        font-size: 1.5rem;
+        margin-bottom: 10px;
+    }
+
+    .about-text ul {
+        font-size: 0.9rem;
+        margin-left: 15px;
+    }
+
+    .contact-title {
+        margin: 40px 0 20px 5%;
+    }
+
+    .contact-title h2 {
+        font-size: 1.8rem;
+        margin: 10px 0;
+    }
+
+    .contact-content {
+        margin: 40px 5% 50px 5%;
+        padding: 15px 12px;
+        width: auto;
+    }
+
+    .contact-content h2 {
+        font-size: 1.5rem;
+    }
+
+    .contact-form {
+        width: 90vw;
+        max-width: 360px;
+    }
+
+    .contact-form .btn {
+        width: 100%;
+        padding: 12px 20px;
+    }
+
+    .footer-title h3 {
+        font-size: 1.3rem;
+        margin: 12px;
+    }
+
+    .footer p {
+        font-size: 0.8rem;
+    }
+}
